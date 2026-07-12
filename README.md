@@ -1,7 +1,5 @@
 # 🔑 Password Generator
 
-[![License: MIT](https://shields.io)](https://opensource.org)
-
 A secure, intuitive, and modern web application that generates strong, completely random passwords. Built entirely using pure, lightweight Vanilla JS, HTML, and CSS.
 
 ---
