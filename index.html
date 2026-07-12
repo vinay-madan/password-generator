@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="card">
+    <h1 class="heading">
+      Generate a<br />
+      <span class="accen  t">random password</span>
+    </h1>
+    <p class="subtext">Never use an insecure password again.</p>
+
+    <button class="generate-btn" id="generateBtn">Generate passwords</button>
+
+    <hr class="divider" />
+
+    <div class="output-row">
+      <div class="output-box" id="outputBox">
+        <span class="placeholder" id="placeholder">Click generate to create a password</span>
+        <span class="password-text" id="passwordText"></span>
+      </div>
+      <button class="copy-btn" id="copyBtn" title="Copy to clipboard">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="options">
+      <div class="option-row">
+        <label for="length">Password length</label>
+        <span class="length-value" id="lengthValue">12</span>
+      </div>
+      <input type="range" id="length" min="4" max="32" value="12" class="slider" />
+
+      <div class="checkbox-grid">
+        <label class="checkbox-option">
+          <input type="checkbox" id="uppercase" checked />
+          <span>Uppercase (A-Z)</span>
+        </label>
+        <label class="checkbox-option">
+          <input type="checkbox" id="lowercase" checked />
+          <span>Lowercase (a-z)</span>
+        </label>
+        <label class="checkbox-option">
+          <input type="checkbox" id="numbers" checked />
+          <span>Numbers (0-9)</span>
+        </label>
+        <label class="checkbox-option">
+          <input type="checkbox" id="symbols" checked />
+          <span>Symbols (!&amp;%$)</span>
+        </label>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
